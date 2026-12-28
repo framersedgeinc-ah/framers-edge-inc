@@ -290,3 +290,4 @@ body.page-enter,body.page-leave{animation:none!important;opacity:1!important;tra
 .nav-call,.button,.footer-cta-link{align-items:center}
 .nav-call span,.button span,.footer-cta-link span{display:inline-flex;align-items:center;line-height:1;transform:none}
 .arr{vertical-align:baseline}
+.review-card:hover:after{background-repeat:no-repeat;background-position:center;background-size:12px 12px}
