@@ -287,3 +287,6 @@ body.page-enter,body.page-leave{animation:none!important;opacity:1!important;tra
 .review-card:after{content:"";background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' fill='none' stroke='%237b303b' stroke-width='1'%3E%3Cpath d='M1.5 8.5 8.5 1.5M3 1.5h5.5V7'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:center;background-size:12px 12px}
 .review-card:hover:after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10' fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Cpath d='M1.5 8.5 8.5 1.5M3 1.5h5.5V7'/%3E%3C/svg%3E")}
 .gallery-jump-icon .play{display:block;width:.8em;height:.8em;fill:currentColor}
+.nav-call,.button,.footer-cta-link{align-items:center}
+.nav-call span,.button span,.footer-cta-link span{display:inline-flex;align-items:center;line-height:1;transform:none}
+.arr{vertical-align:baseline}
