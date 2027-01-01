@@ -291,3 +291,11 @@ body.page-enter,body.page-leave{animation:none!important;opacity:1!important;tra
 .nav-call span,.button span,.footer-cta-link span{display:inline-flex;align-items:center;line-height:1;transform:none}
 .arr{vertical-align:baseline}
 .review-card:hover:after{background-repeat:no-repeat;background-position:center;background-size:12px 12px}
+.hero-slides{position:absolute;inset:0}
+.hero-slides div{position:absolute;inset:0;background-size:cover;opacity:0;animation:heroSlide 30s infinite both}
+.hero-slides::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,19,18,.55),rgba(22,19,18,.1))}
+@keyframes heroSlide{0%{opacity:0}4%,20%{opacity:1}24%,100%{opacity:0}}
+.hero-slides div:first-child{animation-name:heroFirst}
+@keyframes heroFirst{0%,20%{opacity:1}24%,96%{opacity:0}100%{opacity:1}}
+@media (max-width:700px){.hero{flex-direction:column;align-items:stretch;min-height:0}.hero-slides{position:relative;height:270px;flex:none}.hero-slides::after{display:none}.hero-panel{margin:0;max-width:none}}
+@media (prefers-reduced-motion:reduce){.hero-slides div{animation:none!important}.hero-slides div:first-child{opacity:1}}
