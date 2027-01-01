@@ -291,11 +291,16 @@ body.page-enter,body.page-leave{animation:none!important;opacity:1!important;tra
 .nav-call span,.button span,.footer-cta-link span{display:inline-flex;align-items:center;line-height:1;transform:none}
 .arr{vertical-align:baseline}
 .review-card:hover:after{background-repeat:no-repeat;background-position:center;background-size:12px 12px}
-.hero-slides{position:absolute;inset:0}
-.hero-slides div{position:absolute;inset:0;background-size:cover;opacity:0;animation:heroSlide 30s infinite both}
-.hero-slides::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,19,18,.55),rgba(22,19,18,.1))}
+.hero{display:grid;grid-template-columns:minmax(0,43%) minmax(0,1fr);min-height:580px}
+.hero-panel{grid-column:1;grid-row:1;margin:0;width:auto;max-width:none;align-self:stretch;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:48px clamp(28px,4vw,64px);background:#231f1d;box-shadow:none}
+.hero-slides{grid-column:2;grid-row:1;position:relative;overflow:hidden}
+.hero-slides div{position:absolute;inset:0;overflow:hidden;opacity:0;animation:heroSlide 30s infinite both}
+.hero-slides i,.hero-slides b{position:absolute;background-position:center;background-repeat:no-repeat}
+.hero-slides i{inset:-40px;background-size:cover;filter:blur(24px) brightness(.55)}
+.hero-slides b{inset:0;background-size:contain}
 @keyframes heroSlide{0%{opacity:0}4%,20%{opacity:1}24%,100%{opacity:0}}
 .hero-slides div:first-child{animation-name:heroFirst}
 @keyframes heroFirst{0%,20%{opacity:1}24%,96%{opacity:0}100%{opacity:1}}
-@media (max-width:700px){.hero{flex-direction:column;align-items:stretch;min-height:0}.hero-slides{position:relative;height:270px;flex:none}.hero-slides::after{display:none}.hero-panel{margin:0;max-width:none}}
+@media (max-width:860px){.hero{display:flex;flex-direction:column;align-items:stretch;min-height:0}.hero-slides{height:min(68vw,460px);flex:none;order:-1}.hero-panel{padding:32px 24px}}
 @media (prefers-reduced-motion:reduce){.hero-slides div{animation:none!important}.hero-slides div:first-child{opacity:1}}
+@media (min-width:861px){.hero{align-items:stretch}.hero-slides{align-self:stretch}}
