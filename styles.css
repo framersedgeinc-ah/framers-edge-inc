@@ -293,10 +293,10 @@ body.page-enter,body.page-leave{animation:none!important;opacity:1!important;tra
 .review-card:hover:after{background-repeat:no-repeat;background-position:center;background-size:12px 12px}
 .hero-slides{position:absolute;inset:0}
 .hero-slides div{position:absolute;inset:0;background-size:cover;opacity:0;animation:heroSlide 30s infinite both}
-.hero-slides::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,19,18,.4),rgba(22,19,18,0) 60%)}
+.hero-slides::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,19,18,.62),rgba(22,19,18,.22))}
 @keyframes heroSlide{0%{opacity:0}4%,20%{opacity:1}24%,100%{opacity:0}}
 .hero-slides div:first-child{animation-name:heroFirst}
 @keyframes heroFirst{0%,20%{opacity:1}24%,96%{opacity:0}100%{opacity:1}}
+@media (max-width:700px){.hero{min-height:720px;align-items:flex-end;padding-bottom:20px}.hero-panel{margin:0 16px;padding:24px 22px}.hero-slides div{background:none!important;overflow:hidden}.hero-slides div::before,.hero-slides div::after{content:"";position:absolute;background-image:var(--photo);background-repeat:no-repeat;background-position:var(--spot,center)}.hero-slides div::before{inset:-40px;background-size:cover;filter:blur(18px) brightness(.7)}.hero-slides div::after{left:0;right:0;top:0;height:300px;background-size:cover}}
 @media (prefers-reduced-motion:reduce){.hero-slides div{animation:none!important}.hero-slides div:first-child{opacity:1}}
-@media (max-width:700px){.hero{min-height:690px;align-items:flex-end;padding-bottom:14px}.hero-panel{margin:0 12px;padding:22px 20px;background:rgba(31,28,27,.86)}.hero-slides::after{display:none}.hero-slides div{background-size:auto 340px;background-repeat:no-repeat;background-color:#231f1d}.hero-slides div:nth-child(1){background-position:72% 0!important}.hero-slides div:nth-child(n+2){background-position:50% 0!important}.hero-slides div:nth-child(4){background-position:72% 0!important}}
-@media (max-width:700px){.hero-slides div:nth-child(1){background-size:auto 440px;background-position:69% -170px!important}}
+.hours+p{margin-top:30px}
